@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import data from "../../data/landing.json";
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState<boolean>(false);
@@ -11,20 +12,20 @@ export default function Header() {
       <div className="max-w-6xl mx-auto flex items-center justify-between px-6 py-6">
         {/* Logo */}
         <Link href="/" className="text-3xl font-bold text-indigo-600">
-          LOGO
+          {data.header.logo}
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex gap-16">
-          <Link href="#features" className="hover:text-indigo-600 uppercase font-normal text-sm">
-            Features
-          </Link>
-          <Link href="#about" className="hover:text-indigo-600 uppercase font-normal text-sm">
-            About
-          </Link>
-          <Link href="#contact" className="hover:text-indigo-600 uppercase font-normal text-sm">
-            Contact
-          </Link>
+        <nav className="hidden md:block">
+          <ul className="flex gap-14">
+            {data.header.navLinks.map((link, index) => (
+              <li key={index}>
+                <a href={link.href} className="text-black hover:text-indigo-600 text-sm uppercase">
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
         </nav>
 
         {/* Mobile Menu Button */}

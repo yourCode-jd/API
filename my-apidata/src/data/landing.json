@@ -1,9 +1,9 @@
 {
   "header": {
-    "logo": "MyLanding",
+    "logo": "LOGO",
     "navLinks": [
-      { "label": "Features", "href": "#features" },
       { "label": "About", "href": "#about" },
+      { "label": "Features", "href": "#features" },
       { "label": "Testimonials", "href": "#testimonials" },
       { "label": "Contact", "href": "#contact" }
     ]
@@ -48,7 +48,7 @@
   },
 
   "footer": {
-    "logo": "MyLanding",
+    "logo": "Logo",
     "description": "A simple landing page built with Next.js, TypeScript and Tailwind CSS.",
     "links": [
       { "label": "Features", "href": "#features" },

@@ -1,4 +1,3 @@
-import { cache } from "react";
 import Footer from "../components/layout/Footer";
 import Header from "../components/layout/Header";
 import { LandingData } from "../types/landing";
@@ -49,32 +48,18 @@ export default async function Home() {
       >
         <div className="grid grid-cols-1 md:grid-cols-2 gap-16">
           <div>
-            <h2 className="text-left text-3xl font-bold mb-6">About Us</h2>
-            <p className="text-left text-gray-600 max-w-3xl mx-auto mb-6">
-              We build modern web experiences using the latest technologies like
-              Next.js, TypeScript, and Tailwind CSS. Our goal is to create
-              fast-performing, user-friendly, and scalable web applications that
-              help businesses grow online.<br></br> <br></br>
-              We build modern web experiences using the latest technologies like
-              Next.js, TypeScript, and Tailwind CSS. Our goal is to create
-              fast-performing, user-friendly, and scalable web applications that
-              help businesses grow online.
-            </p>
+            <h2 className="text-left text-3xl font-bold mb-6">{data.about.title}</h2>
+            <p className="text-left text-gray-600 max-w-3xl mx-auto mb-6">{data.about.description}</p>
           </div>
           <div className="flex flex-col justify-center gap-6">
             <div className="p-6 bg-gray-100 rounded-xl shadow">
-              <h3 className="text-xl font-semibold mb-2">Our Mission</h3>
-              <p>
-                Deliver simple yet powerful web solutions tailored to your
-                needs.
+              <h3 className="text-xl font-semibold mb-2">{data.about.cards[0].title}</h3>
+              <p>{data.about.cards[0].desc}
               </p>
             </div>
             <div className="p-6 bg-gray-100 rounded-xl shadow">
-              <h3 className="text-xl font-semibold mb-2">Our Vision</h3>
-              <p>
-                To empower developers and businesses with cutting-edge web
-                tools.
-              </p>
+              <h3 className="text-xl font-semibold mb-2">{data.about.cards[1].title}</h3>
+              <p>{data.about.cards[1].desc}</p>
             </div>
           </div>
         </div>
@@ -82,25 +67,23 @@ export default async function Home() {
 
       {/* Features Section */}
       <section id="features" className="py-20 px-6 max-w-6xl mx-auto">
-        <h2 className="text-3xl font-bold text-center mb-12 ">Features</h2>
+        <h2 className="text-3xl font-bold text-center mb-12">{data.features.title}</h2>
         <div className="grid md:grid-cols-3 gap-8 text-center">
-          <div className="p-6 bg-white rounded-xl shadow-xs hover:shadow-lg">
-            <span className="flex items-center justify-center w-16 h-16 mx-auto bg-blue-300 rounded-full mb-5">⚡</span>
-            <h3 className="text-2xl font-semibold mb-2">Fast</h3>
-            <p className="text-base font-medium">Optimized with Next.js for performance.</p>
-          </div>
-          <div className="p-6 bg-white rounded-xl shadow-xs hover:shadow-lg">
-            <span className="flex items-center justify-center w-16 h-16 mx-auto bg-blue-300 rounded-full mb-5">🎨</span>
-            <h3 className="text-2xl font-semibold mb-2">Modern</h3>
-            <p className="text-base font-medium">Styled easily with Tailwind CSS.</p>
-          </div>
-          <div className="p-6 bg-white rounded-xl shadow-xs hover:shadow-lg">
-            <span className="flex items-center justify-center w-16 h-16 mx-auto bg-blue-300 rounded-full mb-5">🚀</span>
-            <h3 className="text-2xl font-semibold mb-2">Deploy</h3>
-            <p className="text-base font-medium">Deploy instantly with Vercel.</p>
-          </div>
+          {data.features.items.map((feature, index) => (
+            <div
+              key={index}
+              className="p-6 bg-white rounded-xl shadow-xs hover:shadow-lg"
+            >
+              <span className="flex items-center justify-center w-16 h-16 mx-auto bg-blue-300 rounded-full mb-5">
+                {feature.icon}
+              </span>
+              <h3 className="text-2xl font-semibold mb-2">{feature.title}</h3>
+              <p className="text-base font-medium">{feature.desc}</p>
+            </div>
+          ))}
         </div>
       </section>
+
 
       {/* Testimonials Section */}
       <section className="py-20 px-6 bg-gray-50">
