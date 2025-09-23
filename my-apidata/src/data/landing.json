@@ -1,0 +1,64 @@
+{
+  "header": {
+    "logo": "MyLanding",
+    "navLinks": [
+      { "label": "Features", "href": "#features" },
+      { "label": "About", "href": "#about" },
+      { "label": "Testimonials", "href": "#testimonials" },
+      { "label": "Contact", "href": "#contact" }
+    ]
+  },
+
+  "hero": {
+    "title": "Welcome to My Landing Page",
+    "subtitle": "A simple landing page built with Next.js, TypeScript and Tailwind CSS.",
+    "button": "Get Started"
+  },
+
+  "features": {
+    "title": "Features",
+    "items": [
+      { "icon": "⚡", "title": "Fast", "desc": "Optimized with Next.js for performance." },
+      { "icon": "🎨", "title": "Modern", "desc": "Styled easily with Tailwind CSS." },
+      { "icon": "🚀", "title": "Deploy", "desc": "Deploy instantly with Vercel." }
+    ]
+  },
+
+  "about": {
+    "title": "About Us",
+    "description": "We build modern web experiences using the latest technologies like Next.js, TypeScript, and Tailwind CSS. Our goal is to create fast-performing, user-friendly, and scalable web applications that help businesses grow online.",
+    "cards": [
+      { "title": "Our Mission", "desc": "Deliver simple yet powerful web solutions tailored to your needs." },
+      { "title": "Our Vision", "desc": "To empower developers and businesses with cutting-edge web tools." }
+    ]
+  },
+
+  "testimonials": {
+    "title": "What People Say",
+    "items": [
+      { "quote": "This landing page template is super easy to use and customize!", "author": "John D." },
+      { "quote": "Clean design and excellent performance. Highly recommended.", "author": "Sarah L." },
+      { "quote": "Saved me hours of work! Perfect for quick projects.", "author": "Alex K." }
+    ]
+  },
+
+  "cta": {
+    "title": "Ready to get started?",
+    "button": "Join Now"
+  },
+
+  "footer": {
+    "logo": "MyLanding",
+    "description": "A simple landing page built with Next.js, TypeScript and Tailwind CSS.",
+    "links": [
+      { "label": "Features", "href": "#features" },
+      { "label": "About", "href": "#about" },
+      { "label": "Contact", "href": "#contact" }
+    ],
+    "socials": [
+      { "label": "Twitter", "href": "https://twitter.com" },
+      { "label": "GitHub", "href": "https://github.com" },
+      { "label": "LinkedIn", "href": "https://linkedin.com" }
+    ]
+  }
+}
